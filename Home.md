@@ -1,3 +1,3 @@
 Screenshot of the VZ chart:
-![](img/Volkszaehler.png)
+![Screenshot](img/Volkszaehler.png)
 
